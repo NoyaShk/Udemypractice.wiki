@@ -1,6 +1,6 @@
 Welcome to the Udemypractice Wiki!
 
-
+[[/images/path/to/image.ext|ALT TEXT]]
 
 # Guide
 
