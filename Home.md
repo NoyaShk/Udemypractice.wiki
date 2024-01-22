@@ -1,6 +1,12 @@
 Welcome to the Udemypractice Wiki!
 
-[[/images/path/to/image.ext|ALT TEXT]]
+# Table of content
+- [Guide](#Guide)
+- [Steps](_edit#steps)
+- [Note](_edit#note)
+
+
+![an image of a cat](https://github.com/NoyaShk/Udemypractice/blob/main/IMG_20210702_142742.jpg)
 
 # Guide
 
@@ -12,7 +18,7 @@ This is a guide about a software.
 
 ## Steps
 
-
+[![Watch the video](https://img.youtube.com/vi/imSua6WUblM/default.jpg)](https://www.youtube.com/watch?v=imSua6WUblM)
 
 ### Note
 
